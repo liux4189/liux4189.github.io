@@ -1,5 +1,5 @@
 ---
-title: "Publications [(Google Scholar Profile)](https://scholar.google.com/citations?user=adggGSQAAAAJ&hl=en)"
+title: "Selected Publications, [(Google Scholar Profile)](https://scholar.google.com/citations?user=adggGSQAAAAJ&hl=en)"
 permalink: /publications/
 author_profile: true
 ---
@@ -7,9 +7,14 @@ author_profile: true
 Conferences 
 ======
 
+<b> [MobiCom'26] UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization</b><br>
+Fangwei Zhang, Yimeng Liu, Franklin Wu, Yi Ding, Zhichao Cao, <b>Ruofeng Liu</b> <br>
+<i> To appear at the 32nd Annual International Conference on Mobile Computing and Networking </i>  <b> (MobiCom '26) </b> 
+  
+
 <b> [NSDI'24] NN-Defined Modulator: Reconfigurable and Portable Software Modulator on IoT Gateways</b><br>
 Jiazhao Wang, Wenchao Jiang, <b>Ruofeng Liu</b>, Bin Hu, Demin Gao, and Shuai Wang <br>
-<i> To appear at the 21st USENIX Symposium on Networked Systems Design and Implementation </i>  <b> (NSDI '24) </b> 
+<i> The 21st USENIX Symposium on Networked Systems Design and Implementation </i>  <b> (NSDI '24) </b> 
 
 <b> [Sensys'23] Egocentric Human Pose Estimation using Head-mounted mmWave Radar</b><br>
 Wenwei Li*, <b>Ruofeng Liu* (co-primary author)</b>, Shuai Wang, Dongjiang Cao, and Wenchao Jiang <br>
