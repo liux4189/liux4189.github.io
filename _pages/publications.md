@@ -10,8 +10,24 @@ Conferences
 <b> [MobiCom'26] UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization</b><br>
 Fangwei Zhang, Yimeng Liu, Franklin Wu, Yi Ding, Zhichao Cao, <b>Ruofeng Liu</b> <br>
 <i> To appear at the 32nd Annual International Conference on Mobile Computing and Networking </i>  <b> (MobiCom '26) </b> 
-  
 
+<b> [ECCV'26] Any to Full: Prompting Depth Anything for Depth Completion in One Stage</b><br>
+Zhiyuan Zhou, <b>Ruofeng Liu (corresponding author)</b>, Taichi Liu, Weijian Zuo, Shanshan Wang, Zhiqing Hong, Desheng Zhang</b> <br>
+<i> European Conference on Computer Vision 2026 </i>  <b> (ECCV '26) </b>
+
+<b> [IROS'26] HRC-BP: Intervention Time Aware Human-Robot Collaborative 3D Bin Packing</b><br>
+Ziyang Lu, Wenjun Lyu, Lidi Zhang, Haotian Wang, Ruofeng Liu, Tian He,  Desheng Zhang</b> <br>
+<i> The 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems  </i>  <b> (IROS'26) </b>
+
+<b> [NeurIPS'25] Towards 3D Objectness Learning in an Open World</b><br>
+Taichi Liu, Zhenyu Wang, <b>Ruofeng Liu </b>, Guang Wang, Desheng Zhang</b> <br>
+<i> Conference on Neural Information Processing Systems </i>  <b> (NeurIPS'25) </b>
+  
+  
+<b> [Sensys'24] Mission: mmWave Radar Person Identification with RGB cameras</b><br>
+<b>Ruofeng Liu</b>, Tianshun Yao, Ruili Shi, Luoyu Mei, Shuai Wang, Zhimeng Yin, Wenchao Jiang</b> <br>
+<i> The 22nd ACM Conference on Embedded Networked Sensor Systems </i>  <b> (Sensys '24) </b>
+  
 <b> [NSDI'24] NN-Defined Modulator: Reconfigurable and Portable Software Modulator on IoT Gateways</b><br>
 Jiazhao Wang, Wenchao Jiang, <b>Ruofeng Liu</b>, Bin Hu, Demin Gao, and Shuai Wang <br>
 <i> The 21st USENIX Symposium on Networked Systems Design and Implementation </i>  <b> (NSDI '24) </b> 
@@ -25,7 +41,7 @@ Wenwei Li*, <b>Ruofeng Liu* (co-primary author)</b>, Shuai Wang, Dongjiang Cao, 
 <i>The 2023 ACM SIGMETRICS conference </i> <b> (SIGMETRICS'23) </b> [[PDF]](https://liux4189.github.io/files/sigmetric23_wifi6_cameraready.pdf) [[Data/Code]](https://github.com/liux4189/wifi-ax-measurement)
 
 <b> [UbiComp'23] Human Parsing with Joint Learning for Dynamic mmWave Radar Point Cloud </b><br>
-Dongjiang Cao, Shuai Wang, <b>Ruofeng Liu (corresponding auhor)</b>, Wenchao Jiang, Tianshun Yao, and Chris xiaoxuanLu <br>
+Dongjiang Cao, Shuai Wang, <b>Ruofeng Liu (corresponding author)</b>, Wenchao Jiang, Tianshun Yao, and Chris xiaoxuanLu <br>
 <i>The ACM international joint conference on pervasive and ubiquitous computing</i> <b>(UbiComp'23).  </b>  [[PDF]](https://liux4189.github.io/files/Parsing_Ubicomp23.pdf)
   
 <b> [UbiComp'22] Cross Vision-RF Gait Re-identification with Low-cost RGB-D Cameras and mmWave Radars </b><br>
