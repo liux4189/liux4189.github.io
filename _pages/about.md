@@ -34,7 +34,7 @@ Research Interests
 Recent News
 ======
 Nov 2026. Serve as the Associate Editor of IMWUT! <br>
-Aug 2026. My Ph.D. student Fangwei Zhang's first work has been accepted to [MobiCom 2026](https://www.sigmobile.org/mobicom/2026/). Congratulations! <br>
+Aug 2026. My Ph.D. student Fangwei Zhang's first work has been accepted to [MobiCom 2026](https://www.sigmobile.org/mobicom/2026/). Congratulations! [[Paper]](https://dl.acm.org/doi/10.1145/3795866.3844461) [[Presentation]](https://youtu.be/zYqjz8ZMYZg?si=WmBCFUtY6-ir-CAW) <br>
 June 2026. Four papers accepted at ECCV 2026, IROS 2026, and UbiComp/ISWC 2026.  <br> 
 Feb 2026.  I will organize the 1st Workshop on Deployment of Foundation Models for Embodied AI co-located with [CVPR 2026](https://wdfm-eai.github.io/CVPR26/). <br>
 Jan 2026.  Serve as TPC of [ICDCS 2026](https://icdcs2026.icdcs.org/), [MOST 2026](https://ieeemobility.org/MOST2026/), and [CHASE 2026](https://conferences.computer.org/chase2026/). <br> 
@@ -44,7 +44,7 @@ Jan 2025.  Serve as the TPC for ICDCS 2025.<br>
 Dec 2025.  Serve as the TPC of [MOST 2025](https://ieeemobility.org/MOST2025/).<br>
 Oct 2024.  Our work on cross Radar-Camera person Re-identification was accepted in Sensys 2024. [[paper](https://liux4189.github.io/files/Mission_Sensys24.pdf)]<br>
 <!--Apr 2024.  Two papers accepted at IJCAI 2024 and CIKM 2024. <br>
-Sep 2023.  Our work on egocentric human pose estimation using mmWave radar headset was accepted in Sensys 2023 [paper](https://liux4189.github.io/files/mmEgo_sensys23.pdf). <br>
+Sep 2023.  Our work on egocentric human pose estimation using mmWave radar headset was accepted at Sensys 2023 [paper](https://liux4189.github.io/files/mmEgo_sensys23.pdf). <br>
 Feb 2023.  Our mmWave human parsing work is accepted in [Ubicomp 2023](https://www.ubicomp.org/ubicomp-iswc-2023/). The paper is available [online](https://dl.acm.org/doi/abs/10.1145/3580779). <br>
 Jan 2023.  Our Wi-Fi 6 measurement paper is accepted in [SIGMETRICS 2023](https://www.sigmetrics.org/sigmetrics2023/). The paper is available at [ACM](https://dl.acm.org/doi/10.1145/3579451) and [[PDF]](https://liux4189.github.io/files/sigmetric23_wifi6_cameraready.pdf). The data and code are open source at [[Data/Code]](https://github.com/liux4189/wifi-ax-measurement). <be>
 July 2022. Three wireless sensing works got accepted. One accepted in UbiComp 2022 and two accepted in SECON 2022.<br>
