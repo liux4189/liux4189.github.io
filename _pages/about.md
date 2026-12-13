@@ -54,15 +54,39 @@ Jan 2021. Our paper "WiBeacon" was accepted to [MobiCom 2021](https://www.sigmob
 
 Demo
 ======
-<div style="max-width: 720px; margin: 20px auto;">
+<div style="display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+            gap: 15px;
+            width: 100%;
+            margin: 20px auto;">
+
   <iframe
-    style="width: 50%; aspect-ratio: 16/9; border: 0;"
+    style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 8px;"
     src="https://www.youtube.com/embed/RX_Jjqzj-qw"
-    title="YouTube video player"
+    title="Video 1"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen>
   </iframe>
+
+  <iframe
+    style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 8px;"
+    src="https://www.youtube.com/embed/OrWJZhMqSII"
+    title="Video 2"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+
+  <iframe
+    style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 8px;"
+    src="https://www.youtube.com/embed/VQp9xX5JrVw"
+    title="Video 3"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+
 </div>
 
 Service
