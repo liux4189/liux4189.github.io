@@ -6,9 +6,17 @@ header:
   image: header-about.jpg
 ---
 
-Sensing and AI
+Sensing System and AI
 ======
-I am building novel sensing systems with the emerging sensing techniques (e.g., mmWave radar, UWB, and acoustic). My researc topics find a wide spectrum of applications in human computer interaction, mobile computing and autonomous driving.  Technically, I am interested in multi-modal sensor fusion among RF/wireless (e.g., mmWave radar and conventional sensors (e.g., camera and IMU) to address their inherent limitations. 
+I am building novel sensing systems with emerging sensing techniques (e.g., mmWave radar, UWB, and acoustic). My research topics find a wide spectrum of applications in human-computer interaction, mobile computing, and autonomous driving.  Technically, I am interested in multi-modal sensor fusion among RF/wireless (e.g., mmWave radar and conventional sensors (e.g., camera and IMU) to address their inherent limitations. 
+
+![]({{site.url}}{{site.baseurl}}/images/mmEgo.png){: .align-left}
+<b>UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization.</b> <br>
+We present UltraLEGO, a modular ultra-wideband phased array architecture that enables flexible array reconfiguration without circuit redesign while simultaneously supporting heterogeneous sensing and localization paradigms. It requires zero hardware redesign to adapt to diversified wireless sensing and localization tasks. To address phase incoherence among modularized array elements, we leverage multipath correlations in wireless channel estimation and incorporate the mechanism into a unified sensing and localization framework.
+[[MobiCom'26]](https://dl.acm.org/doi/10.1145/3795866.3844461) 
+{:style="clear: left"}
+
+
 
 ![]({{site.url}}{{site.baseurl}}/images/mmEgo.png){: .align-left}
 <b>Egocentric Human Pose Estimation using Head-mounted mmWave Radar.</b> <br>
