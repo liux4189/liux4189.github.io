@@ -33,6 +33,7 @@ Research Interests
 
 Recent News
 ======
+Nov 2026. Serve as the Associate Editor of IMWUT!
 Aug 2026. My Ph.D. student Fangwei Zhang's first work has been accepted to [MobiCom 2026](https://www.sigmobile.org/mobicom/2026/). Congratulations! <br>
 June 2026. Four papers accepted at ECCV 2026, IROS 2026, and UbiComp/ISWC 2026.  <br> 
 Feb 2026.  I will organize the 1st Workshop on Deployment of Foundation Models for Embodied AI co-located with [CVPR 2026](https://wdfm-eai.github.io/CVPR26/). <br>
@@ -55,7 +56,7 @@ Demo
 ======
 <div style="max-width: 720px; margin: 20px auto;">
   <iframe
-    style="width: 100%; aspect-ratio: 16/9; border: 0;"
+    style="width: 50%; aspect-ratio: 16/9; border: 0;"
     src="https://www.youtube.com/embed/RX_Jjqzj-qw"
     title="YouTube video player"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
